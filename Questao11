@@ -1,0 +1,7 @@
+numeros = []
+
+for i in range(5):
+    n = int(input("Digite um numero: "))
+    numeros.append(n)
+
+print("Numeros inseridos:", numeros)
