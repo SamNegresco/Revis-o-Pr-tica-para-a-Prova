@@ -1,0 +1,12 @@
+num = int(input("Montar a tabuada de: "))
+inicio = int(input("Começar por: "))
+fim = int(input("Terminar em: "))
+
+print(f"Vou montar a tabuada de {num} começando em {inicio} e terminando em {fim}:")
+
+while inicio <= fim:
+    resultado = num * inicio
+
+    print(f"{num} X {inicio} = {resultado}")
+
+    inicio = inicio + 1
